@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.demo1.MainController"
+            prefWidth="600" prefHeight="400">
+
+    <Label fx:id="welcomeText" layoutX="220" layoutY="180" text="Click the button!"/>
+    <Button text="Connect Hibernate"
+            layoutX="230" layoutY="210"
+            onAction="#onHelloButtonClick"/>
+</AnchorPane>
